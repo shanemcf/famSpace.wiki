@@ -9,7 +9,6 @@ _As of 8/27/20 Team Sync_
         * .trim()
     * lastName
         * .trim()
-        * toLowercase
     * email
         *  validate using existing email REGEX
         * dedupe on email
