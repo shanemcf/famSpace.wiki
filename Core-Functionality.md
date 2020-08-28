@@ -1,4 +1,5 @@
 ## A summary of key features for the FamSpace MVP
+_As of 8/27/20 Team Sync_
 
 * Login
     * email
