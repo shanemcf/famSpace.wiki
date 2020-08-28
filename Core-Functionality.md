@@ -31,11 +31,9 @@ _As of 8/27/20 Team Sync_
     * user icon consists of initials with random color background
     * Front-Facing User Dashboard (more streamlined)
         * contact information
-        * contact info
     * Self-Facing User Dashboard (more interactive/more content)
-        * favorite photos
-        * user icon consists of initials with random color background
-        * edit options for content fields
+        * "favorite" photos
+        * edit options for contact info fields
 * Upcoming Events Dashboard
     * subdivided by event type (birthday, anniversary)
     * show tiles for events within the next 30 days
