@@ -34,6 +34,6 @@ _As of 8/27/20 Team Sync_
         * "favorite" photos
         * edit options for contact info fields
 * Upcoming Events Dashboard
-    * subdivided by event type (birthday, anniversary)
+    * -subdivided by event type (birthday, anniversary)- MVP will consist only of birthdays
     * show tiles for events within the next 30 days
     * accordion menu
