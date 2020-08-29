@@ -24,16 +24,17 @@ _As of 8/27/20 Team Sync_
         * user
         * date posted
     * full sized image
-    * comments sorts DESC by date
+    * comments sorts DESC by createdTS
 * User Dashboards: 
     * ingest a bunch of these guys: https://randomuser.me/
-    * user icon consists of initials with random color background
+    * user icon consists of initials with random color background or randomuser image
     * Front-Facing User Dashboard (more streamlined)
         * contact information
+        * familial relationship dropdown
     * Self-Facing User Dashboard (more interactive/more content)
-        * "favorite" photos
+        * ~~"favorite" photos~~ Favorite photo features have been iceboxed
         * edit options for contact info fields
 * Upcoming Events Dashboard
-    * -subdivided by event type (birthday, anniversary)- MVP will consist only of birthdays
+    * ~~subdivided by event type (birthday, anniversary)~~ MVP will consist only of birthdays
     * show tiles for events within the next 30 days
     * accordion menu
