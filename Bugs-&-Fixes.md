@@ -34,3 +34,10 @@ Defects as of 8/30/20
 * Actual: A '?' is appended to the URL
 
 **Solution**
+
+***
+
+### Issue 5
+**Image upload issues**
+* Expected: Images can be attached and uploaded
+* Actual: Images are not being stored as expected
