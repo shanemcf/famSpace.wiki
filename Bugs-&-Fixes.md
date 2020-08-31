@@ -11,6 +11,7 @@ Defects as of 8/30/20
 
 ### Issue 2 
 **Issues with eventListeners on dashboard-self.js**
+* eventListeners throw console errors due to elements being 'undefined'
 
 **Solution**
 
@@ -20,6 +21,8 @@ Defects as of 8/30/20
 
 ### Issue 3 
 **Navigation issues**
+* Expected: [insert details]
+* Actual: [further details]
 
 **Solution**
 
