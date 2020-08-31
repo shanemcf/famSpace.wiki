@@ -10,7 +10,7 @@ Defects as of 8/30/20
 ***
 
 ### Issue 2 
-**Issues with eventListeners on dashboard-self.js **
+**Issues with eventListeners on dashboard-self.js**
 
 **Solution**
 
