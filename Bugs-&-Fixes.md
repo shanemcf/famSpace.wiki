@@ -18,14 +18,14 @@ Defects as of 8/30/20
 ***
 
 
-Issue 3 
+### Issue 3 
 **Navigation issues**
 
 **Solution: **
 
 ***
 
-Issue 4 
+### Issue 4 
 **"Fam creation" button does not redirect properly**
 * Expected: User is redirected to root after creating a Fam
 * Actual: A '?' is appended to the URL
