@@ -6,7 +6,8 @@ Defects as of 8/30/20
 * Actual: Endpoint returns '200', but a post is not created
 
 **Solution**
-[TBD]
+* Issue was likely due to premature implementation of the 'withAuth' middleware. The POST route was actually redirecting the user to the login page, which was deemed a "success". Removing this middleware allows posts to be created as expected. 
+* The plan will be to reinstate the 'withAuth' middleware once the front end form to add posts has been finalized so that the end-to-end flow of an authenticated user creating a post can be completed.
 
 ***
 
@@ -35,7 +36,20 @@ Defects as of 8/30/20
 * Actual: A '?' is appended to the URL
 
 **Solution**
-[TBD]
+* A new 'fam' table record was actually not being created. 
+* We weren't hitting the 'fetch' properly because the generatedFamKey was actually 'undefined'. Although we were creating a famKey, we weren't grabbing it from the <p> tag. A lesson in the important difference between .value and .textContent!
+* Once that was resolved, the variable wasn't actually being properly called to use the generatedFamKey to create a new 'fam' record.
+The flow worked as expected once the post route was updated from this:
+  `Fam.create({
+    famKey: req.body.famKey
+  })`
+to this:
+  `Fam.create({
+    famKey: req.body.generatedFamKey
+  })` 
+
+
+
 ***
 
 ### Issue 5
