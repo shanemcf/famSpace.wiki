@@ -6,6 +6,7 @@ Defects as of 8/30/20
 * Actual: Endpoint returns '200', but a post is not created
 
 **Solution**
+[TBD]
 
 ***
 
@@ -14,7 +15,7 @@ Defects as of 8/30/20
 * eventListeners throw console errors due to elements being 'undefined'
 
 **Solution**
-
+[TBD]
 
 ***
 
@@ -25,7 +26,7 @@ Defects as of 8/30/20
 * Actual: [further details]
 
 **Solution**
-
+[TBD]
 ***
 
 ### Issue 4 
@@ -34,10 +35,13 @@ Defects as of 8/30/20
 * Actual: A '?' is appended to the URL
 
 **Solution**
-
+[TBD]
 ***
 
 ### Issue 5
 **Image upload issues**
 * Expected: Images can be attached and uploaded
 * Actual: Images are not being stored as expected
+
+**Solution**
+[TBD]
