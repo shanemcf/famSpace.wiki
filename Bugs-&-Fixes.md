@@ -5,14 +5,14 @@ Defects as of 8/30/20
 * Expected: Create posts
 * Actual: Endpoint returns '200', but a post is not created
 
-**Solution:**
+**Solution**
 
 ***
 
 ### Issue 2 
 **Issues with eventListeners on dashboard-self.js **
 
-**Solution: **
+**Solution**
 
 
 ***
@@ -21,7 +21,7 @@ Defects as of 8/30/20
 ### Issue 3 
 **Navigation issues**
 
-**Solution: **
+**Solution**
 
 ***
 
@@ -30,4 +30,4 @@ Defects as of 8/30/20
 * Expected: User is redirected to root after creating a Fam
 * Actual: A '?' is appended to the URL
 
-**Solution: **
+**Solution**
