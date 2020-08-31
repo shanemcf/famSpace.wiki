@@ -1,29 +1,33 @@
 Defects as of 8/30/20
 
-## Issue: POST/posts route is not working properly
+### Issue 1 
+**POST/posts route is not working properly**
 * Expected: Create posts
 * Actual: Endpoint returns '200', but a post is not created
 
-### Solution:
+**Solution:**
 
 ***
 
-## Issue: Issues with eventListeners on dashboard-self.js 
+### Issue 2 
+**Issues with eventListeners on dashboard-self.js **
 
-### Solution: 
+**Solution: **
 
 
 ***
 
 
-## Issue: Navigation issues
+Issue 3 
+**Navigation issues**
 
-### Solution: 
+**Solution: **
 
 ***
 
-## Issue: "Fam creation" button does not redirect properly
+Issue 4 
+**"Fam creation" button does not redirect properly**
 * Expected: User is redirected to root after creating a Fam
 * Actual: A '?' is appended to the URL
 
-### Solution: 
+**Solution: **
